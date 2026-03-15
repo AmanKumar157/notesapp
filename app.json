@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "notes-app",
+    "slug": "notes-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#007AFF",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.notesapp.app"
+    },
+    "android": {
+      "package": "com.notesapp.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#007AFF"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
